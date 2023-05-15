@@ -7,22 +7,42 @@ Welcome to our group contribution; this is Master Roshi group
 
 # Table of Content:
 
-1. ## Group meeting Reports:
+## Group meeting Reports:
 * Our first group meeting report is Here
 * Our second group meeting report is Here 
 * Our third group meeting report is Here 
 
-1. ## Stakeholder Register:
+## Stakeholder Register:
 * Our Stakeholder Register is Here
 
-1. ## Personas:
+## Personas:
 * Our Personas are Here
 
-1. ## Resource Needs:
+## Resource Needs:
 * Our Resource Needs are Here
 
-1. ## Gantt Chart
+## Gantt Chart
 * Our Gantt Chart is Here
 
-1. ## Risk Register:
+## Risk Register:
 * Our Risk Register is Here
+
+## Progress reports 
+Here are the three updated reports
+
+1. Report 1
+1. Report 2
+1. Report 3
+
+
+
+
+
+
+
+
+
+
+
+
+
