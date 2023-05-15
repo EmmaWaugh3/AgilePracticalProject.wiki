@@ -1,37 +1,28 @@
-Welcome to our group contribution,
+Welcome to our group contribution; this is Master Roshi group
 
-# Group member are:
+# Group members are:
 * Emma
 * Porche
 * Te
 
 # Table of Content:
 
-## Group meeting Reports:
+1. ## Group meeting Reports:
 * Our first group meeting report is Here
 * Our second group meeting report is Here 
 * Our third group meeting report is Here 
-* Our fourth group meeting report is Here 
-* Our fifth group meeting report is Here 
-* Our sixth group meeting report is Here 
-* Our seventh group meeting report is Here 
-* Our eighth group meeting report is Here 
-* Our ninth group meeting report is Here 
-* Our tenth group meeting report is Here 
-* Our eleventh group meeting report is Here 
-* Our twelfth group meeting report is Here 
 
-## Stakeholder Register:
+1. ## Stakeholder Register:
 * Our Stakeholder Register is Here
 
-## Personas:
+1. ## Personas:
 * Our Personas are Here
 
-## Resource Needs:
+1. ## Resource Needs:
 * Our Resource Needs are Here
 
-## Gnatt Chart
-* Our Gnatt Chart is Here
+1. ## Gantt Chart
+* Our Gantt Chart is Here
 
-## Risk Register:
+1. ## Risk Register:
 * Our Risk Register is Here
