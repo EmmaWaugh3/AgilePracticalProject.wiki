@@ -27,12 +27,11 @@ Welcome to our group contribution; this is Master Roshi group
 ## Risk Register:
 * Our Risk Register is Here
 
-## Progress reports 
-Here are the three updated reports
-
 ## User Acceptance Testing
 * Our User Acceptance Testing is Here
 
+## Progress reports 
+* Here are the three updated reports
 1. Report 1
 1. Report 2
 1. Report 3
