@@ -32,9 +32,10 @@ Welcome to our group contribution; this is Master Roshi group
 
 ## Progress reports 
 * Here are the three updated reports
-1. Report 1 - ([I1 - Progress Report.docx](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752522/I1.-.Progress.Report.docx))
+1. Report 1 - [I1 - Progress Report.docx](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752546/I1.-.Progress.Report.docx)
 1. Report 2 - [I2 - Progress Report - Final.docx](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752541/I2.-.Progress.Report.-.Final.docx)
 1. Report 3 - [I3 - Progress Report - Final.docx](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752543/I3.-.Progress.Report.-.Final.docx)
+
 
 
 
