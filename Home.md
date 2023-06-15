@@ -16,7 +16,9 @@ Welcome to our group contribution; this is Master Roshi group
 * Our Stakeholder Register is [Here](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752557/I1.-.W1.2.Stakeholder.Register.docx)
 
 ## Personas:
-* Our Personas are [Here](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752558/I1.-.W3.4.Persona.docx)
+* Our Personas are [Here](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752811/I1.-.W3.4.Persona.docx)
+* Our Persona Test/Reviews are [Here](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752813/I1.-.W3.4.Persona.Testing.Review.docx)
+
 
 ## Resource Needs:
 * Our Resource Needs are [Here](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752559/I2.-.W5.6.Resource.Needs.docx)
@@ -35,8 +37,6 @@ Welcome to our group contribution; this is Master Roshi group
 1. Report 1 - [Click Here](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752546/I1.-.Progress.Report.docx)
 1. Report 2 - [Click Here](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752541/I2.-.Progress.Report.-.Final.docx)
 1. Report 3 - [Click Here](https://github.com/EmmaWaugh3/AgilePracticalProject/files/11752543/I3.-.Progress.Report.-.Final.docx)
-
-
 
 
 
